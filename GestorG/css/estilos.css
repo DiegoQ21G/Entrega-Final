@@ -1,0 +1,187 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  margin-top: 40px;
+  padding: 32px 28px 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  width: 350px;
+}
+
+h1 {
+  text-align: center;
+  color: #2d3a4b;
+  margin-bottom: 4px;
+}
+
+h4 {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+#contenedorFiltro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+#contenedorFiltro label {
+  font-size: 0.95rem;
+  color: #2d3a4b;
+  white-space: nowrap;
+}
+
+#contenedorFiltro select {
+  margin-bottom: 0;
+  width: auto;
+  flex: 1;
+}
+
+#contenedorBotones,
+#contenedorBotonesModal {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+button {
+  background: #3f7edb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+#btnVaciar {
+  background: #6b7280;
+}
+
+#btnVaciar:hover {
+  background: #374151;
+}
+
+#listaGastos {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px 0;
+}
+
+#listaGastos li {
+  background: #f1f5f9;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  gap: 8px;
+}
+
+#listaGastos li.ingreso {
+  border: 1px solid #16a34a;
+}
+
+#listaGastos li.gasto {
+  border: 1px solid #f87171;
+}
+
+#listaGastos li span {
+  flex: 1;
+}
+
+.btn-eliminar {
+  background: #f87171;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-eliminar:hover {
+  background: #dc2626;
+}
+
+.btn-editar {
+  background: #f59e0b;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-editar:hover {
+  background: #d97706;
+}
+
+#totalTexto {
+  font-weight: bold;
+  color: #2563eb;
+  font-size: 1.2rem;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.oculto {
+  display: none;
+}
+
+.modal-contenido {
+  background: #fff;
+  padding: 28px;
+  border-radius: 10px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal-contenido h3 {
+  margin: 0 0 8px 0;
+  color: #2d3a4b;
+}

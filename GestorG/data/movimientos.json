@@ -1,0 +1,14 @@
+[
+  { "descripcion": "Sueldo", 
+    "monto": 1500, 
+    "categoria": "Trabajo", 
+    "tipo": "ingreso" },
+  { "descripcion": "Supermercado",
+    "monto": 200, 
+    "categoria": "Comida", 
+    "tipo": "gasto" },
+  { "descripcion": "Alquiler", 
+    "monto": 500, 
+    "categoria": "Vivienda", 
+    "tipo": "gasto" }
+]
